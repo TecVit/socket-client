@@ -1,13 +1,22 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  --max-width: 1200px;
+  --porcent-width: 95%;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Colors */
+  --one: #020617;
+  --two: #0f172a;
+  --three: #1e293b;
+  --four: #334155;
+  --five: #475569;
+  --six: #64748b;
+  --seven: #94a3b8;
+  --eight: #cbd5e1;
+  --nine: #e2e8f0;
+  --ten: #e7edf4; /* f1f5f9 */
+  --eleven: #f8fafc;
+
+  --green: #27a233;
+  --red: #af0c0c;
 }
 
 html,
@@ -28,6 +37,7 @@ body {
   box-sizing: border-box;
   padding: 0;
   margin: 0;
+  font-family: var(--font-custom);
 }
 
 a {

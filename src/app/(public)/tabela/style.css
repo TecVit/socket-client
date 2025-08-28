@@ -1,0 +1,88 @@
+.container-dashboard {
+  width: 100%;
+  height: auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0px auto;
+  
+  /* Sem Background Image */
+  /* background: var(--eleven); */
+
+  /* Com Background Image */
+  background-image: url("/images/background.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.container-dashboard .content-dashboard {
+  width: var(--porcent-width);
+  max-width: var(--max-width);
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 35px 0px;
+  color: var(--eleven);
+}
+
+.container-dashboard .content-dashboard h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.container-dashboard .content-dashboard table {
+  width: 100%;
+  margin: 25px 0px;
+  overflow: hidden;
+  border-collapse: collapse;
+  text-align: left;
+  vertical-align: middle;
+  border-radius: 16px;
+
+  /* Sem Background Image */
+  /* box-shadow: 0px 0px 10px var(--eight); */
+}
+
+.container-dashboard .content-dashboard table thead {
+  color: var(--eleven);
+  background: var(--three);
+}
+
+.container-dashboard .content-dashboard table thead tr th {
+  font-size: 17px;
+  font-weight: 600;
+  padding: 25px 30px;
+}
+
+.container-dashboard .content-dashboard table tbody {
+  color: var(--two);
+  background: var(--eleven);
+}
+
+.container-dashboard .content-dashboard table tbody tr:nth-child(even) {
+  background: var(--ten);
+}
+
+.container-dashboard .content-dashboard table tbody tr td {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 25px 30px;
+}
+
+.container-dashboard .content-dashboard table tbody tr td.positive {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.container-dashboard .content-dashboard table tbody tr td.negative {
+  color: var(--red);
+  font-weight: 600;
+}
+
+tr.updated {
+  background-color: #fffae6;
+  transition: background 0.5s;
+}
